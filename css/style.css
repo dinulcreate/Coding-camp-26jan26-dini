@@ -1,0 +1,18 @@
+.logo {
+    width: 75px;
+    height: 75px;
+    background-color: #e54848;
+    border-radius: 50%;
+    background-image: url(https://picsum.photos/id/13/2500/1667);
+    background-size: cover;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+html {
+    scroll-behavior: smooth; 
+}
